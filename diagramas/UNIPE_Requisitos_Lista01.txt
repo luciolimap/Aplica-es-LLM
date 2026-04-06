@@ -1,0 +1,271 @@
+====================================================================
+  UNIPÊ — ANÁLISE E DESENVOLVIMENTO DE SISTEMAS
+  Lista 01 — Exercícios de Modelagem UML
+  Requisitos Funcionais e Não-Funcionais
+====================================================================
+
+--------------------------------------------------------------------
+QUESTÃO 01 — CONTA DE LUZ
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF01.1 - Cadastrar leituras mensais do medidor de luz com data,
+           número, KW gasto, valor a pagar e data de pagamento.
+  RF01.2 - Calcular automaticamente a média de consumo mensal.
+  RF01.3 - Consultar o mês de menor consumo registrado.
+  RF01.4 - Consultar o mês de maior consumo registrado.
+  RF01.5 - Listar o histórico de contas cadastradas.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF01.1 - Os cálculos de média devem ser atualizados
+            automaticamente após cada novo cadastro.
+  RNF01.2 - Os dados devem ser persistidos para consultas futuras.
+  RNF01.3 - A interface deve ser de fácil uso (planilha simples).
+  RNF01.4 - O sistema deve suportar vários anos de histórico.
+
+--------------------------------------------------------------------
+QUESTÃO 02 — CLASSE TEXTOSAÍDA
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF02.1 - Configurar o tamanho da fonte do texto exibido.
+  RF02.2 - Selecionar a cor da fonte entre: preto, branco, azul,
+           amarelo e cinza.
+  RF02.3 - Selecionar a cor do fundo entre: preto, branco, azul,
+           amarelo e cinza.
+  RF02.4 - Exibir o texto configurado em componente do tipo Label.
+  RF02.5 - Exibir o texto configurado em componente do tipo Edit.
+  RF02.6 - Exibir o texto configurado em componente do tipo Memo.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF02.1 - A classe não deve ter herança de componente visual,
+            garantindo independência de plataforma.
+  RNF02.2 - A seleção de cor deve ser restrita às cinco opções
+            definidas (validação de entrada).
+  RNF02.3 - A classe deve ser reutilizável em diferentes projetos.
+
+--------------------------------------------------------------------
+QUESTÃO 03 — BONECO EM MOVIMENTO
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF03.1 - Criar um boneco com nome, posição X, posição Y e
+           direção atual.
+  RF03.2 - Mover o boneco para cima, alterando a coordenada Y.
+  RF03.3 - Mover o boneco para baixo, alterando a coordenada Y.
+  RF03.4 - Mover o boneco para a direita, alterando a coordenada X.
+  RF03.5 - Mover o boneco para a esquerda, alterando a coordenada X.
+  RF03.6 - Consultar a posição atual (X, Y) e direção do boneco.
+  RF03.7 - Configurar o nome do boneco.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF03.1 - O sistema deve atualizar a posição em tempo real
+            durante o movimento.
+  RNF03.2 - Os limites da tela devem ser respeitados (o boneco
+            não pode sair da área de exibição).
+  RNF03.3 - A direção atual deve refletir o último movimento
+            executado.
+
+--------------------------------------------------------------------
+QUESTÃO 04 — HORÁRIO DE REMÉDIOS
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF04.1 - Cadastrar remédio com: nome do paciente, data de início,
+           quantidade de dias, vezes ao dia, dosagem e nome.
+  RF04.2 - Sugerir automaticamente todos os horários possíveis
+           para o remédio com base nas vezes ao dia.
+  RF04.3 - Permitir que o usuário escolha o melhor horário
+           dentre os sugeridos.
+  RF04.4 - Calcular e exibir a data de término do tratamento.
+  RF04.5 - Exibir a planilha de horários do dia selecionado.
+  RF04.6 - Reorganizar os horários do dia quando o usuário
+           atrasar a tomada de um remédio.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF04.1 - O sistema deve rodar em dispositivos SmartPhone.
+  RNF04.2 - A reorganização de horários deve ocorrer
+            automaticamente sem intervenção manual.
+  RNF04.3 - Notificações de horário devem ser enviadas
+            pontualmente ao usuário.
+  RNF04.4 - Os dados devem ser persistidos localmente no
+            dispositivo.
+
+--------------------------------------------------------------------
+QUESTÃO 05 — GASTOS DIÁRIOS
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF05.1 - Cadastrar gasto com: tipo, data, valor e forma de
+           pagamento.
+  RF05.2 - Registrar forma de pagamento: dinheiro, cartão crédito,
+           cartão débito, Ticket Alimentação ou Ticket Refeição.
+  RF05.3 - Listar o total de gastos mensais agrupados por tipo.
+  RF05.4 - Exibir quanto foi gasto em cada tipo de forma de
+           pagamento por mês.
+  RF05.5 - Gerar relatório mensal consolidado dos gastos.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF05.1 - O relatório deve ser gerado ao final de cada mês.
+  RNF05.2 - Os valores monetários devem ter precisão de 2 casas
+            decimais.
+  RNF05.3 - O sistema deve permitir filtros por tipo de gasto e
+            forma de pagamento.
+  RNF05.4 - Os dados devem ser mantidos por no mínimo 12 meses.
+
+--------------------------------------------------------------------
+QUESTÃO 06 — COMANDA ELETRÔNICA (PDV)
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF06.1 - Criar uma comanda eletrônica com número identificador.
+  RF06.2 - Registrar produtos consumidos na comanda com produto
+           e quantidade.
+  RF06.3 - Calcular o valor de cada item (quantidade × valor
+           unitário).
+  RF06.4 - Calcular o valor total da comanda ao finalizar.
+  RF06.5 - Finalizar a comanda no caixa, gerando o total a pagar.
+  RF06.6 - Cadastrar produtos com nome e valor unitário.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF06.1 - O sistema deve ser responsivo e funcionar em
+            dispositivos portáteis do atendente.
+  RNF06.2 - A leitura da comanda no caixa deve ser rápida
+            (tempo de resposta < 2 segundos).
+  RNF06.3 - O valor total deve ser calculado automaticamente
+            sem possibilidade de edição manual.
+  RNF06.4 - O sistema deve garantir integridade dos dados de
+            preço dos produtos.
+
+--------------------------------------------------------------------
+QUESTÃO 07 — LISTA DE COMPRAS
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF07.1 - Cadastrar item de compra com: nome do produto,
+           unidade, quantidade mensal, quantidade a comprar
+           e preço estimado.
+  RF07.2 - Calcular o subtotal de cada item (quantidade × preço).
+  RF07.3 - Calcular o total estimado da lista de compras.
+  RF07.4 - Atualizar o preço estimado de um produto mensalmente.
+  RF07.5 - Analisar comparativo de gastos mensais por produto.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF07.1 - O sistema deve permitir variação de quantidade
+            entre meses diferentes.
+  RNF07.2 - Não é necessário controlar marcas dos produtos.
+  RNF07.3 - O total deve ser recalculado automaticamente após
+            qualquer alteração de quantidade ou preço.
+  RNF07.4 - O sistema deve ser de uso pessoal (usuário único).
+
+--------------------------------------------------------------------
+QUESTÃO 08 — COLEÇÃO DE CDs (SIMPLES)
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF08.1 - Cadastrar CD com: nome do cantor/conjunto, título
+           e ano de lançamento.
+  RF08.2 - Listar todos os CDs cadastrados na coleção.
+  RF08.3 - Consultar CDs por cantor ou conjunto.
+  RF08.4 - Consultar CDs por título.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF08.1 - O sistema deve rodar em dispositivos Palm-top com
+            recursos limitados.
+  RNF08.2 - A busca deve ser rápida mesmo com grande volume
+            de registros.
+  RNF08.3 - A interface deve ser simples e intuitiva para uso
+            em dispositivo móvel.
+
+--------------------------------------------------------------------
+QUESTÃO 09 — COLEÇÃO DE CDs (VARIAÇÃO A)
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF09.1 - Cadastrar CD com título, ano, indicador de coletânea
+           e indicador de duplo.
+  RF09.2 - Associar múltiplos músicos a um CD (sem vínculo com
+           músicas individuais).
+  RF09.3 - Cadastrar músicas de cada CD com título e duração
+           da faixa.
+  RF09.4 - Listar todos os CDs de um determinado músico.
+  RF09.5 - Consultar em quais CDs uma determinada música aparece.
+  RF09.6 - Representar relacionamentos entre CD, Músico e Música
+           com multiplicidades adequadas.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF09.1 - O diagrama de classes deve especificar multiplicidades
+            nos relacionamentos.
+  RNF09.2 - O sistema deve suportar CDs com número variável de
+            músicos e faixas.
+  RNF09.3 - Consultas por músico e por música devem retornar
+            resultados precisos.
+  RNF09.4 - Os relacionamentos devem ser representados como
+            atributos derivados na modelagem.
+
+--------------------------------------------------------------------
+QUESTÃO 10 — SALA DE REUNIÃO
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF10.1 - Cadastrar salas de reunião com número e capacidade
+           (número de lugares).
+  RF10.2 - Cadastrar funcionários com nome, cargo e ramal.
+  RF10.3 - Registrar reserva de sala com: data, horário, assunto,
+           funcionário responsável e sala.
+  RF10.4 - Verificar disponibilidade de salas em uma data e
+           faixa de horário.
+  RF10.5 - Listar salas livres em determinada data e faixa
+           de horário.
+  RF10.6 - Realocar uma reunião, alterando sala e/ou data
+           e/ou horário.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF10.1 - O sistema deve controlar as 3 salas da empresa
+            simultaneamente.
+  RNF10.2 - Não deve ser possível reservar a mesma sala para
+            dois eventos no mesmo horário (integridade).
+  RNF10.3 - A consulta de disponibilidade deve responder
+            rapidamente (< 1 segundo).
+  RNF10.4 - Os dados devem ser organizados por mês e dia
+            (equivalente à estrutura de pastas Excel).
+  RNF10.5 - O sistema deve ser multiusuário (vários setores
+            podem fazer reservas).
+
+--------------------------------------------------------------------
+QUESTÃO 11 — HERANÇA
+--------------------------------------------------------------------
+
+REQUISITOS FUNCIONAIS (RF):
+  RF11.1 - Identificar atributos comuns entre Funcionário e
+           Cliente: nome, dataNascimento, endereço e teleContato.
+  RF11.2 - Criar superclasse "Pessoa" com os atributos e métodos
+           comuns: cadastrar() e obterIdade().
+  RF11.3 - Subclasse "Funcionario" herda de Pessoa e mantém:
+           matricula, salario, dataAdmissao, /cargo,
+           reajustarSalario() e promover().
+  RF11.4 - Subclasse "Cliente" herda de Pessoa e mantém:
+           codigo, /profissao, /historico e obterHistorico().
+  RF11.5 - Representar a hierarquia de herança no diagrama
+           de classes UML com seta de generalização.
+
+REQUISITOS NÃO-FUNCIONAIS (RNF):
+  RNF11.1 - A superclasse deve ser abstrata para evitar
+            instâncias diretas de Pessoa.
+  RNF11.2 - A herança deve evitar duplicação de código e
+            atributos entre as subclasses.
+  RNF11.3 - O diagrama deve seguir a notação UML padrão para
+            generalização/especialização.
+  RNF11.4 - Atributos derivados devem ser identificados com
+            a notação "/" conforme padrão UML.
+
+====================================================================
+  Legenda:
+  RF  = Requisito Funcional (o que o sistema deve fazer)
+  RNF = Requisito Não-Funcional (como o sistema deve se comportar)
+  {der.} = atributo derivado (calculado a partir de outros)
+====================================================================
+  Elaborado para: UNIPÊ — Análise e Desenvolvimento de Sistemas
+  Disciplina: Análise Orientada a Objetos
+  Professor: Ricardo Roberto
+====================================================================
